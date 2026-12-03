@@ -8,7 +8,8 @@
     "description": "Farmer's Delight for Minecraft Bedrock, as a native LeviLamina mod",
     "tags": [
       "platform:levilamina",
-      "type:mod"
+      "type:mod",
+      "food"
     ]
   },
   "variants": [
